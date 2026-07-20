@@ -119,7 +119,7 @@ Full-stack platform with JWT + GitHub OAuth, learner dashboards, and REST APIs f
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=akashsingh14581&theme=dracula&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" />
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=akashsingh14581&theme=dracula&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" />
 
 </div>
 
