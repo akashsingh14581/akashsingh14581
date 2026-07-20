@@ -112,8 +112,20 @@ Full-stack platform with JWT + GitHub OAuth, learner dashboards, and REST APIs f
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akashsingh14581&show_icons=true&theme=dracula&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5" width="48%" />
-<img src="https://streak-stats.demolab.com?user=akashsingh14581&theme=dracula&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" width="48%" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=akashsingh14581&show_icons=true&theme=dracula&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&count_private=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akashsingh14581&layout=compact&theme=dracula&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&text_color=E5E5E5" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=akashsingh14581&theme=dracula&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=akashsingh14581&theme=react-dark&hide_border=true&bg_color=0A0A0A&color=D4AF37&line=D4AF37&point=E5E5E5" />
 
 </div>
 
