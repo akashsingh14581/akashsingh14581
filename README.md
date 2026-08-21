@@ -1,25 +1,21 @@
 <div align="center">
 
-<img width="100%" style="border-radius:12px" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0033,25:6A00FF,50:B300FF,75:FF00C8,100:FFC700&height=300&section=header&text=AKASH%20SINGH&fontSize=60&fontColor=FFFFFF&fontAlignY=35&animation=twinkling&desc=%E2%9A%A1%20Full%20Stack%20Developer%20%E2%80%94%20MERN%20%E2%9A%A1&descAlignY=58&descColor=FFE600&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:1A0033,25:6A00FF,50:B300FF,75:FF00C8,100:FFC700&height=260&section=header&text=AKASH%20SINGH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=%E2%9A%A1%20Full%20Stack%20Developer%20%E2%80%94%20MERN%20%E2%9A%A1&descAlignY=60&descColor=FFE600&descSize=20" />
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="380" style="border-radius:14px; box-shadow: 0 0 35px rgba(179,0,255,0.6);" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FFC700&background=00000000&center=true&vCenter=true&repeat=true&width=650&height=50&lines=%E2%9A%A1+Crafting+Scalable+Web+Apps;React+%E2%80%A2+Vue+%E2%80%A2+Node+%E2%80%A2+MongoDB;Secure+Auth+%E2%80%A2+Clean+Code+%E2%9A%A1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FFC700&center=true&vCenter=true&repeat=true&width=650&height=45&lines=%E2%9A%A1+Crafting+Scalable+Web+Apps;React+%E2%80%A2+Vue+%E2%80%A2+Node+%E2%80%A2+MongoDB;Secure+Auth+%E2%80%A2+Clean+Code+%E2%9A%A1" alt="Typing SVG" />
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/akash-singh-dev/">
-<img src="https://img.shields.io/badge/-LinkedIn-1a0033?style=for-the-badge&logo=linkedin&logoColor=FFC700" />
+<img src="https://img.shields.io/badge/LinkedIn-B300FF?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://akashsingh-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/-Portfolio-1a0033?style=for-the-badge&logo=vercel&logoColor=FFC700" />
+<img src="https://img.shields.io/badge/Portfolio-FF00C8?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="mailto:yadav.akashsingh007@gmail.com">
-<img src="https://img.shields.io/badge/-Email-1a0033?style=for-the-badge&logo=gmail&logoColor=FFC700" />
+<img src="https://img.shields.io/badge/Email-FFC700?style=for-the-badge&logo=gmail&logoColor=black" />
 </a>
 
 <br/><br/>
@@ -27,8 +23,6 @@
 <img src="https://komarev.com/ghpvc/?username=akashsingh14581&color=B300FF&style=for-the-badge&label=PROFILE+VIEWS" />
 
 </div>
-
-<img width="100%" src="https://raw.githubusercontent.com/mayankm26/mayankm26/output/snake.svg">
 
 <br/>
 
@@ -70,7 +64,7 @@ Full-Stack Developer with **2+ years** of experience engineering production-grad
 
 Rebuilt from 10+ broken pages into a fully responsive, SEO-ready production platform — secure auth, employee management, job postings, admin CRUD, automated email workflows.
 
-<img src="https://img.shields.io/badge/Vue.js-0A0A0A?style=flat-square&logo=vuedotjs&logoColor=4FC08D"/> <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/GSAP-0A0A0A?style=flat-square&logo=greensock&logoColor=88CE02"/>
+<img src="https://img.shields.io/badge/Vue.js-1A0033?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/> <img src="https://img.shields.io/badge/Node.js-1A0033?style=for-the-badge&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-1A0033?style=for-the-badge&logo=mongodb&logoColor=47A248"/>
 
 <br/><br/>
 
@@ -84,7 +78,7 @@ Rebuilt from 10+ broken pages into a fully responsive, SEO-ready production plat
 
 Responsive Vue.js frontend with events, gallery, and constitution pages, backed by a secure admin dashboard with JWT auth, RBAC, and full CRUD for members & events.
 
-<img src="https://img.shields.io/badge/Vue.js-0A0A0A?style=flat-square&logo=vuedotjs&logoColor=4FC08D"/> <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/JWT-0A0A0A?style=flat-square&logo=jsonwebtokens&logoColor=FFC700"/>
+<img src="https://img.shields.io/badge/Vue.js-1A0033?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/> <img src="https://img.shields.io/badge/Node.js-1A0033?style=for-the-badge&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/JWT-1A0033?style=for-the-badge&logo=jsonwebtokens&logoColor=FFC700"/>
 
 <br/><br/>
 
@@ -100,7 +94,7 @@ Responsive Vue.js frontend with events, gallery, and constitution pages, backed 
 
 Full-stack learning platform with JWT + GitHub OAuth authentication, learner dashboards, and RESTful APIs for course and progress management.
 
-<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-0A0A0A?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/OAuth-0A0A0A?style=flat-square&logo=auth0&logoColor=FFC700"/>
+<img src="https://img.shields.io/badge/React-1A0033?style=for-the-badge&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-1A0033?style=for-the-badge&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/OAuth-1A0033?style=for-the-badge&logo=auth0&logoColor=FFC700"/>
 
 <br/><br/>
 
@@ -114,7 +108,7 @@ Full-stack learning platform with JWT + GitHub OAuth authentication, learner das
 
 Location-based shop discovery platform enabling product search, user follow notifications, and real-time business updates.
 
-<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=F7DF1E"/> <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/Express-0A0A0A?style=flat-square&logo=express&logoColor=fff"/>
+<img src="https://img.shields.io/badge/JavaScript-1A0033?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/> <img src="https://img.shields.io/badge/Node.js-1A0033?style=for-the-badge&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/Express-1A0033?style=for-the-badge&logo=express&logoColor=fff"/>
 
 <br/><br/>
 
@@ -136,24 +130,34 @@ Location-based shop discovery platform enabling product search, user follow noti
 
 <br/>
 
-### `05.` GitHub Metrics
+### `05.` GitHub Trophies
 
 <div align="center">
 
-<img width="49%" style="border-radius:12px; box-shadow: 0 0 25px rgba(179,0,255,0.35);" src="https://github-stats-extended.vercel.app/api?username=akashsingh14581&show_icons=true&theme=radical&hide_border=true&bg_color=140023&title_color=FFC700&icon_color=FF00C8&text_color=E5E5E5&count_private=true" />
-<img width="49%" style="border-radius:12px; box-shadow: 0 0 25px rgba(179,0,255,0.35);" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akashsingh14581&layout=compact&theme=radical&hide_border=true&bg_color=140023&title_color=FFC700&text_color=E5E5E5" />
+<img src="https://github-profile-trophy.vercel.app/?username=akashsingh14581&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" />
+
+</div>
+
+<br/>
+
+### `06.` GitHub Metrics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akashsingh14581&show_icons=true&theme=tokyonight&hide_border=true&bg_color=140023&title_color=FFC700&icon_color=FF00C8&text_color=E5E5E5&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsingh14581&layout=compact&theme=tokyonight&hide_border=true&bg_color=140023&title_color=FFC700&text_color=E5E5E5" />
 
 </div>
 
 <div align="center">
 
-<img width="100%" style="border-radius:12px; box-shadow: 0 0 25px rgba(255,199,0,0.25);" src="https://github-readme-streak-stats-eight.vercel.app?user=akashsingh14581&theme=radical&hide_border=true&background=140023&ring=FF00C8&fire=FFC700&currStreakLabel=FFC700" />
+<img width="100%" src="https://github-readme-streak-stats-eight.vercel.app?user=akashsingh14581&theme=tokyonight&hide_border=true&background=140023&ring=FF00C8&fire=FFC700&currStreakLabel=FFC700" />
 
 </div>
 
 <div align="center">
 
-<img width="100%" style="border-radius:12px; box-shadow: 0 0 25px rgba(179,0,255,0.35);" src="https://github-readme-activity-graph.vercel.app/graph?username=akashsingh14581&theme=react-dark&hide_border=true&bg_color=140023&color=FFC700&line=FF00C8&point=E5E5E5" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashsingh14581&theme=react-dark&hide_border=true&bg_color=140023&color=FFC700&line=FF00C8&point=E5E5E5" />
 
 </div>
 
@@ -163,6 +167,6 @@ Location-based shop discovery platform enabling product search, user follow noti
 
 <sub>⚡ Thanks for visiting — always open to discussing ambitious ideas. ⚡</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC700,25:FF00C8,50:B300FF,75:6A00FF,100:1A0033&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:FFC700,25:FF00C8,50:B300FF,75:6A00FF,100:1A0033&height=100&section=footer" />
 
 </div>
