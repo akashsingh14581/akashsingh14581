@@ -67,6 +67,6 @@ Find nearby shops, search for products, follow businesses and get their updates.
 <p align="center">
 <img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akashsingh14581&layout=compact&hide_border=true&bg_color=17143A&title_color=FFC857&text_color=F5F6FF" alt="Most used languages">
 </p>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashsingh14581&hide_border=true&bg_color=17143A&color=F5F6FF&line=FF6B6B&point=2DD4BF&title_color=FFC857" alt="Contribution activity graph">
+<img width="100%" src="https://raw.githubusercontent.com/akashsingh14581/akashsingh14581/output/snake.svg" alt="Snake animation over my contribution graph">
 
 <img src="./assets/footer.svg" width="100%" alt="Next stop: your idea. Say hello.">
