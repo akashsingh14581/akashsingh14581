@@ -1,162 +1,72 @@
-<div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Akash Singh, Full Stack Developer, MERN Stack">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&color=0:0F0C29,50:302B63,100:24243E&height=280&section=header&text=AKASH%20SINGH&fontSize=60&fontColor=D4AF37&fontAlignY=45&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%94%20MERN&descAlignY=62&descColor=E5E5E5&descSize=18" />
+<p align="center">
+<a href="https://akashsingh-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-17143A?style=for-the-badge&logo=vercel&logoColor=FFC857" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/akash-singh-dev/"><img src="https://img.shields.io/badge/LinkedIn-17143A?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"></a>
+<a href="https://github.com/akashsingh14581"><img src="https://img.shields.io/badge/GitHub-17143A?style=for-the-badge&logo=github&logoColor=9B8CFF" alt="GitHub"></a>
+<a href="mailto:yadav.akashsingh007@gmail.com"><img src="https://img.shields.io/badge/Email-17143A?style=for-the-badge&logo=gmail&logoColor=FF6B6B" alt="Email"></a>
+</p>
 
-<br/>
+## Hello, I’m Akash
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=650&lines=Crafting+Scalable+Web+Applications;React.js+%E2%80%A2+Vue.js+%E2%80%A2+Node.js+%E2%80%A2+MongoDB;Secure+Auth+%E2%80%A2+Clean+Architecture+%E2%80%A2+Performance" alt="Typing SVG" />
+I’m a full stack developer with 2+ years of experience building responsive web applications. I work in **React.js and Vue.js** on the frontend and **Node.js, Express.js and MongoDB** behind it: REST APIs, authentication and role-based access, and admin dashboards. I like clean structure and practical fixes to real problems.
 
-<br/><br/>
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<a href="https://www.linkedin.com/in/akash-singh-dev/">
-<img src="https://img.shields.io/badge/-LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=D4AF37" />
-</a>
-<a href="https://akashsingh-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/-Portfolio-0A0A0A?style=for-the-badge&logo=vercel&logoColor=D4AF37" />
-</a>
-<a href="mailto:yadav.akashsingh007@gmail.com">
-<img src="https://img.shields.io/badge/-Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D4AF37" />
-</a>
+## Experience
 
-</div>
+<img src="./assets/journey.svg" width="100%" alt="Lifelayer Health Solutions, then MyDocIn IT Solutions (current)">
 
-<br/>
+**Full Stack Developer, MyDocIn IT Solutions Pvt. Ltd.** (current, joined in May)<br>
+I handle the whole application: responsive UI, frontend and backend.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+**Full Stack Developer (MERN), Lifelayer Health Solutions Pvt. Ltd.** (previous, joined April 2024, Faridabad)
 
-### `01.` Profile
+- Built a job application portal with JWT authentication, multi-step validation and role-based access.
+- Delivered an admin dashboard for employee records, with automated email through Nodemailer.
+- Rebuilt the company website as a responsive, SEO-friendly platform.
 
-Full-Stack Developer with **2+ years** of experience engineering production-grade web applications on the MERN stack. Currently building secure, scalable systems at **Lifelayer Health Solutions**, with a focus on clean architecture, authentication systems, and pixel-perfect UI.
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<br/>
+## Featured projects
 
-### `02.` Experience
+<a href="https://github.com/akashsingh14581/servicehub"><img src="./assets/servicehub.svg" width="100%" alt="ServiceHub: local service marketplace"></a>
 
-<table>
-<tr>
-<td width="100%">
+Customers find electricians, plumbers, cleaners and more, then call or WhatsApp them without an account. Providers control whether their number is public and set their availability; admins approve them. Bookings have a status lifecycle and reviews open only after completion. Contact privacy and roles are enforced on the server, with integration tests.
 
-**Full-Stack Developer (MERN)** · Lifelayer Health Solutions Pvt. Ltd.
-<sub>Apr 2024 — Present · Faridabad, India</sub>
+`React` `Vite` `Tailwind CSS` `Node.js` `Express` `MongoDB` `JWT`<br>
+[Source code (frontend and backend)](https://github.com/akashsingh14581/servicehub) · [Flow diagrams](https://github.com/akashsingh14581/servicehub/blob/HEAD/FLOW.md)
 
-- Engineered a production-grade job application portal with secure JWT auth, multi-step validation, and RBAC — automating the company's entire hiring workflow
-- Delivered an Admin Dashboard with full CRUD for employee lifecycle management, integrated with automated email workflows via Nodemailer
-- Rebuilt the company website from 10+ broken pages into a fully responsive, SEO-optimised production platform
-- Elevated UI/UX with GSAP scroll animations and Tailwind CSS — achieving pixel-perfect rendering across devices
-- Integrated Vue.js with Node/Express/MongoDB via optimised REST APIs, improving Lighthouse performance scores
+<a href="https://github.com/akashsingh14581/learnify-frontend"><img src="./assets/learnify.svg" width="100%" alt="Learnify: EdTech platform"></a>
 
-</td>
-</tr>
-</table>
+Email-OTP, Google and GitHub sign-in, role-based dashboards, a course builder, a video player with progress tracking, Razorpay checkout and completion certificates.
 
-<br/>
+`React` `Redux Toolkit` `Tailwind CSS` `Node.js` `Express` `MongoDB`<br>
+[Frontend](https://github.com/akashsingh14581/learnify-frontend) · [Backend](https://github.com/akashsingh14581/learnify-backend)
 
-### `03.` Selected Work
+<img src="./assets/knowyourarea.svg" width="100%" alt="KnowYourArea: location-based discovery">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4>🏥 Lifelayer Health Solutions</h4>
-<sub>Company Platform · Production</sub>
-<br/><br/>
+Find nearby shops, search for products, follow businesses and get their updates.
 
-Rebuilt from 10+ broken pages into a fully responsive, SEO-ready production platform — secure auth, employee management, job postings, admin CRUD, automated email workflows.
+`JavaScript` `Node.js` `Express`
 
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D"/> <img src="https://img.shields.io/badge/Node.js-333?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-333?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/GSAP-333?style=flat-square&logo=greensock&logoColor=88CE02"/>
+<img src="./assets/divider.svg" width="100%" alt="">
 
-<br/><br/>
+## Stack
 
-<a href="https://github.com/akashsingh14581/lifelayer-web-2.0"><img src="https://img.shields.io/badge/Frontend-🔒_Private-1a1a1a?style=flat-square"/></a> <a href="https://github.com/akashsingh14581/lifelayerWebBackend2.0"><img src="https://img.shields.io/badge/Backend-🔒_Private-1a1a1a?style=flat-square"/></a>
+<img src="./assets/stack.svg" width="100%" alt="React, Vue, JavaScript, Tailwind CSS, Node.js, Express, MongoDB, Git, GitHub, Postman, Vercel">
 
-</td>
-<td width="50%" valign="top">
-<h4>🩺 NCCP College Website</h4>
-<sub>Admin Dashboard + Public Site</sub>
-<br/><br/>
+<img src="./assets/divider.svg" width="100%" alt="">
 
-Responsive Vue.js frontend with events, gallery, and constitution pages, backed by a secure admin dashboard with JWT auth, RBAC, and full CRUD for members & events.
+## GitHub activity
 
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D"/> <img src="https://img.shields.io/badge/Node.js-333?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-333?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/JWT-333?style=flat-square&logo=jsonwebtokens&logoColor=D4AF37"/>
+<p align="center">
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=akashsingh14581&show_icons=true&hide_border=true&bg_color=17143A&title_color=FFC857&icon_color=2DD4BF&text_color=F5F6FF" alt="GitHub statistics">
+<img width="49%" src="https://github-readme-streak-stats-eight.vercel.app?user=akashsingh14581&hide_border=true&background=17143A&ring=FF6B6B&fire=FFC857&currStreakLabel=FFC857&sideLabels=F5F6FF&currStreakNum=F5F6FF&sideNums=F5F6FF&dates=B9B8DA" alt="Contribution streak">
+</p>
+<p align="center">
+<img width="60%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akashsingh14581&layout=compact&hide_border=true&bg_color=17143A&title_color=FFC857&text_color=F5F6FF" alt="Most used languages">
+</p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akashsingh14581&hide_border=true&bg_color=17143A&color=F5F6FF&line=FF6B6B&point=2DD4BF&title_color=FFC857" alt="Contribution activity graph">
 
-<br/><br/>
-
-<a href="https://github.com/akashsingh14581/nccp-frontend"><img src="https://img.shields.io/badge/Frontend-Repo-D4AF37?style=flat-square&logo=github"/></a> <a href="https://github.com/akashsingh14581/nccp-backend"><img src="https://img.shields.io/badge/Backend-Repo-D4AF37?style=flat-square&logo=github"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4>📚 Learnify</h4>
-<sub>EdTech Platform</sub>
-<br/><br/>
-
-Full-stack learning platform with JWT + GitHub OAuth authentication, learner dashboards, and RESTful APIs for course and progress management.
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Node.js-333?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/MongoDB-333?style=flat-square&logo=mongodb&logoColor=47A248"/> <img src="https://img.shields.io/badge/OAuth-333?style=flat-square&logo=auth0&logoColor=D4AF37"/>
-
-<br/><br/>
-
-<a href="https://github.com/akashsingh14581/learnify-frontend"><img src="https://img.shields.io/badge/Frontend-Repo-D4AF37?style=flat-square&logo=github"/></a> <a href="https://github.com/akashsingh14581/learnify-backend"><img src="https://img.shields.io/badge/Backend-Repo-D4AF37?style=flat-square&logo=github"/></a>
-
-</td>
-<td width="50%" valign="top">
-<h4>📍 KnowYourArea</h4>
-<sub>Location-Based Discovery Platform</sub>
-<br/><br/>
-
-Location-based shop discovery platform enabling product search, user follow notifications, and real-time business updates.
-
-<img src="https://img.shields.io/badge/JavaScript-333?style=flat-square&logo=javascript&logoColor=F7DF1E"/> <img src="https://img.shields.io/badge/Node.js-333?style=flat-square&logo=nodedotjs&logoColor=339933"/> <img src="https://img.shields.io/badge/Express-333?style=flat-square&logo=express&logoColor=fff"/>
-
-<br/><br/>
-
-<a href="https://github.com/akashsingh14581/KnowYourArea-frontend"><img src="https://img.shields.io/badge/Frontend-Repo-D4AF37?style=flat-square&logo=github"/></a> <a href="https://github.com/akashsingh14581/KnowYourArea-backend"><img src="https://img.shields.io/badge/Backend-🔒_Private-1a1a1a?style=flat-square"/></a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-### `04.` Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,vue,js,nodejs,express,mongodb,tailwind,git,github,postman,vercel&theme=dark" />
-
-</div>
-
-<br/>
-
-### `05.` GitHub Metrics
-
-<div align="center">
-
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=akashsingh14581&show_icons=true&theme=dracula&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&icon_color=D4AF37&text_color=E5E5E5&count_private=true" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akashsingh14581&layout=compact&theme=dracula&hide_border=true&bg_color=0A0A0A&title_color=D4AF37&text_color=E5E5E5" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats-eight.vercel.app?user=akashsingh14581&theme=dracula&hide_border=true&background=0A0A0A&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akashsingh14581&theme=react-dark&hide_border=true&bg_color=0A0A0A&color=D4AF37&line=D4AF37&point=E5E5E5" />
-
-</div>
-
-<br/>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
-
-<sub>⭐ Thanks for visiting — always open to discussing ambitious ideas.</sub>
-
-<img src="https://komarev.com/ghpvc/?username=akashsingh14581&color=D4AF37&style=flat-square&label=Profile+Views" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&color=0:24243E,50:302B63,100:0F0C29&height=100&section=footer" />
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Next stop: your idea. Say hello.">
